@@ -1,0 +1,6 @@
+@HardwareStore.API_HostAddress = http://localhost:5226
+
+GET {{HardwareStore.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
