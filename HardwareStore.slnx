@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/HardwareStore.API.Tests/HardwareStore.API.Tests.csproj" />
+    <Project Path="tests/HardwareStore.Application.Tests/HardwareStore.Application.Tests.csproj" />
+    <Project Path="tests/HardwareStore.Domain.Tests/HardwareStore.Domain.Tests.csproj" />
+    <Project Path="tests/HardwareStore.Infrastructure.Tests/HardwareStore.Infrastructure.Tests.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/HardwareStore.API/HardwareStore.API.csproj" />
+    <Project Path="src/HardwareStore.Application/HardwareStore.Application.csproj" />
+    <Project Path="src/HardwareStore.Infrastructure/HardwareStore.Infrastructure.csproj" />
+    <Project Path="src/HardwareStore.Domain/HardwareStore.Domain.csproj" />
+  </Folder>
+</Solution>
