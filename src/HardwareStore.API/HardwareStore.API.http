@@ -1,6 +1,13 @@
-@HardwareStore.API_HostAddress = http://localhost:5226
+@host = https://localhost:7255
 
-GET {{HardwareStore.API_HostAddress}}/weatherforecast/
-Accept: application/json
+### Create a product
+# @name create
+POST {{host}}/api/products
+Content-Type: application/json
 
-###
+{
+  "name": "Pipe Wrench 14\"",
+  "code": "",
+  "description": "Heavy-duty cast iron pipe wrench.",
+  "price": 24.99
+}
