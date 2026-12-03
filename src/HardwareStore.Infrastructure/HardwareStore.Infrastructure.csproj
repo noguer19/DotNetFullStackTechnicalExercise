@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\HardwareStore.Application\HardwareStore.Application.csproj" />
+  </ItemGroup>
+
 </Project>
