@@ -7,7 +7,18 @@ Content-Type: application/json
 
 {
   "name": "Pipe Wrench 14\"",
-  "code": "",
+  "code": "WR-014",
   "description": "Heavy-duty cast iron pipe wrench.",
   "price": 24.99
+}
+
+### Update the created product
+PUT {{host}}/api/products/{{create.response.body.$.id}}
+Content-Type: application/json
+
+{
+  "name": "Pipe Wrench 14\" (Pro)",
+  "code": "WR-014",
+  "description": "Heavy-duty cast iron pipe wrench, lifetime warranty.",
+  "price": 29.99
 }

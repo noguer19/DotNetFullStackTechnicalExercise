@@ -32,3 +32,8 @@ public abstract class ProductRequestValidator<T> : AbstractValidator<T>
 public class CreateProductRequestValidator : ProductRequestValidator<CreateProductRequest>
 {
 }
+
+public class UpdateProductRequestValidator : ProductRequestValidator<UpdateProductRequest>
+{
+}
+

@@ -9,5 +9,15 @@ public class ProductRepository : IProductRepository
     {
         return Task.CompletedTask;
     }
+
+    public Task<Product?> GetByIdAsync(string id, CancellationToken cancellationToken = default)
+    {
+        return Task.FromResult<Product?>(new Product { Id = id, Name = "Sample Product", Code = "SAMPLE-CODE", Price = 100.00m });
+    }
+
+    public Task UpdateAsync(Product product, CancellationToken cancellationToken = default)
+    {
+        return Task.CompletedTask;
+    }
 }
 

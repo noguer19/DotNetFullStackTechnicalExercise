@@ -19,5 +19,13 @@ public class Product
             Price = price
         };
     }
+
+    public void Update(string name, string code, string description, decimal price)
+    {
+        Name = name.Trim();
+        Code = code;
+        Description = description.Trim();
+        Price = price;
+    }
 }
 
